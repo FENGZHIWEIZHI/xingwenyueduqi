@@ -1,0 +1,5 @@
+### API Keys ###
+config.properties
+
+# 项目排除路径
+/out/
